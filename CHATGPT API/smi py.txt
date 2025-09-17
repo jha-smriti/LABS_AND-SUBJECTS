@@ -7,7 +7,7 @@ user:prompt
 assistant=response
 to extract the role= 'role':response.choices[0].message.role
 bot
-DISCORD_BOT_TOKEN
+DISCORD_BOT_TOKEN (see .env file)
 
 1096897131031298148
 url generator

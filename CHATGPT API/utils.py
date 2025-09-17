@@ -1,7 +1,6 @@
 import openai
-
-API_KEY = "OPENAI_API_KEY"
-
+import os
+API_KEY = os.environ.get('OPENAI_API_KEY')
 openai.api_key = API_KEY
 
 

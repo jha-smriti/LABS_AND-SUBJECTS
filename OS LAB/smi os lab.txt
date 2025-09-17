@@ -1,0 +1,25 @@
+main()
+{ 
+   for (i=0;i<3;i++)
+{
+
+fork();
+
+}
+  p1 (parent process calls fork function three times and forms three processes)
+ p2   p3 p4   
+
+pi process executes this funcion fork amd then p1 process makes another child process p2             
+
+
+
+#incldue <stdlib.h>
+#include <sys/types.h>
+#inlcude <sys/wait.h>
+#include <unistd.h>
+
+int main()
+{
+        printf("A\n");
+        fork();
+         printf ("B\n");                                                                                                             ~                                                                                      

@@ -1,0 +1,14 @@
+in role as a key we take three - system user assistant
+{key:value} pair
+system:initialization message
+user:prompt
+assistant:response
+user:prompt
+assistant=response
+to extract the role= 'role':response.choices[0].message.role
+bot
+DISCORD_BOT_TOKEN
+
+1096897131031298148
+url generator
+https://discord.com/api/oauth2/authorize?client_id=1097077737853812786&permissions=8&scope=bot

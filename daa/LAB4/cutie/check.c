@@ -1,0 +1,9 @@
+#include <stdio.h>
+#include <time.h>
+
+int main() {
+    clock_t t;
+    t = clock();
+    printf("Start time: %ld\n", t);
+    return 0;
+}

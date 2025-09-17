@@ -1,0 +1,126 @@
+CREATE DATABASE sql_Department_store_management;
+
+USE sql_Department_store_management;
+
+CREATE TABLE product ( product_id varchar(255) not null unique primary key , Name_of_the_product varchar (255) not null unique , Quantity_in_stock varchar(255) , Unit_price varchar(255) not null ,
+ Input_on_date varchar(255) not null , Quantity_sold varchar(255) , Type_of_product varchar(255)) ;
+
+INSERT INTO product   VALUES( 25478 , 'fabricon sweatshirt' , 4500 , 550.00 , '2021-04-30' , 1500 , 'apparels' );
+INSERT INTO product  VALUES( 58796 , 'black pullover hoodie' ,	3500 , 792.00 , '2021-03-09' , 2500 , 'apparels');
+INSERT INTO product  VALUES( 58945 , 'tye&dye orange pullover' , 9800 , 756.00 , '2021-07-05' , 8965  , 'apparels');
+INSERT INTO product  VALUES( 78549 , 'solid black bodycon dress' , 8500 , 838.00 , '2021-04-29' , 5000   , 'apparels');
+INSERT INTO product  VALUES( 96885 , 'silver cami top' , 7000 , 1352.00 , '2021-04-18' , 3500 , 'apparels');
+INSERT INTO product  VALUES( 48596 , 'blue wide leg jeans' , 1500 , 2000.00 , '2021-06-21' , 7000 , 'apparels');
+INSERT INTO product  VALUES( 65845 , 'gray joggers' , 8000 , 756.00 , '2021-05-22' , 5600 , 'apparels' );
+INSERT INTO product  VALUES( 78596 , 'floral white A line dress' , 1200 , 1100.00 , '2021-04-13' , 800 , 'apparels');
+INSERT INTO product  VALUES( 89657 , 'placket t shirt' , 3000 , 742.00 , '2021-04-30' , 1500 , 'apparels');
+INSERT INTO product  VALUES( 14258 , 'black corset boning' , 2500 , 650.00 , '2021-01-26' , 1230 , 'apparels');
+INSERT INTO product  VALUES( 32569 , 'white mom jeans' , 5000 , 985.00 , '2021-03-08' , 3580 , 'apparels');
+INSERT INTO product  VALUES( 58685 , 'cow print wide leg jeans' , 9000 , 2000.00 , '2021-03-16' , 5200 , 'apparels');
+INSERT INTO product  VALUES( 52679 , 'leather pencil skirt' , 	1000 , 900.00 , '2021-09-25' , 6800 , 'apparels');
+INSERT INTO product  VALUES( 48579 , 'plaid slit skirt' , 2400 , 890.00 , '2021-01-25' , 1050 , 'apparels');
+INSERT INTO product  VALUES( 84596 , 'skater skirt' , 1500 , 900.00 , '2021-08-19' , 800, 'apparels');
+
+
+ 
+INSERT INTO product  VALUES( 48996 , 'shampoo' , 4500 , 250.00 , '2021-04-21' , 1200 , 'bath and body essentials');
+INSERT INTO product  VALUES( 25348 , 'pears soap 5x5 pack' , 5600 , 155.00	, '2021-03-12' , 2345, 'bath and body essentials');
+INSERT INTO product  VALUES( 15892 , 'dettol hand soap' , 9766 , 234.00 , '2021-05-04' , 4567, 'bath and body essentials');
+INSERT INTO product  VALUES( 65848 , 'dettol handwash' , 5678 , 55.00 , '2021-01-23' , 345, 'bath and body essentials');
+INSERT INTO product  VALUES( 54789 , 'body shower and gel vivel' , 4321 , 420.00 ,	'2021-05-31' , 2345, 'bath and body essentials');
+INSERT INTO product  VALUES( 85964 , 'bodylotion vaseline' , 5678 , 89.00 , '2021-04-23' , 456, 'bath and body essentials');
+INSERT INTO product  VALUES( 98562 , 'gentle cleansing handwash' , 1233 , 124.00 , '2021-03-24' , 9000, 'bath and body essentials');
+INSERT INTO product  VALUES( 35698 , 'flamingo deep nourishing cream' , 3421 , 345.00 , '2021-03-12' ,2345, 'bath and body essentials');
+INSERT INTO product  VALUES( 54785 , 'nivea breathable body lotion' , 2340 , 299.00 , '2021-03-24' , 1000, 'bath and body essentials');
+INSERT INTO product  VALUES( 79845 , 'hempz hydrating hand cream' , 5555 , 199.00 , '2021-02-26' , 4567, 'bath and body essentials');
+INSERT INTO product  VALUES( 15485 , 'sunflower -rose gel' , 909 , 123.00 , '2021-02-11' , 400, 'bath and body essentials');
+INSERT INTO product  VALUES( 25486 , 'himalayan facewash' , 6780 , 345.25 , '2021-05-29' , 5672, 'bath and body essentials');
+INSERT INTO product  VALUES( 58946 , 'jasmine-vanilla soap' , 5432 , 550.00 , '2021-04-22' , 4567, 'bath and body essentials');
+INSERT INTO product  VALUES( 95682 , 'savlon herbal handwash gel' , 9000 , 78.00 , '2021-01-31' , 7890, 'bath and body essentials');
+INSERT INTO product  VALUES( 32545 , 'glitters gold hairoil' , 3214 , 981.00 , '2021-04-20' , 2345, 'bath and body essentials');
+
+ 
+
+INSERT INTO product  VALUES( 14859 , 'Amul milk' , 3000 , 25.00 , '2021-01-01' , 2967 , 'fresh produce');
+INSERT INTO product  VALUES( 25784 , 'Amul paneer 200g' , 1500 , 70.00 , '2021-01-01' , 1087, 'fresh produce');
+INSERT INTO product  VALUES( 34586 , 'Amul dahi 250g' , 2000 , 20.00 , '2021-01-01' , 1786, 'fresh produce');
+INSERT INTO product  VALUES( 40246 , 'red onion 1kg' , 500 , 30.00 , '2021-01-10' , 478, 'fresh produce');
+INSERT INTO product  VALUES( 53002 , 'russet potato 1kg' , 500 , 35.00 , '2021-01-10' , 423, 'fresh produce');
+INSERT INTO product  VALUES( 60024 , 'lettuce-romaine,heart' , 100 , 40.25 , '2021-02-05' , 87, 'fresh produce');
+INSERT INTO product  VALUES( 70249 , 'tomato 1kg' , 400 , 15.00 , '2021-02-15' , 376, 'fresh produce');
+INSERT INTO product  VALUES( 98756 , 'soy milk 500mL' , 1000 , 1128.47 , '2021-03-06' , 986, 'fresh produce');
+INSERT INTO product  VALUES( 10556 , 'green peas 1kg' , 1500 , 1857.25 , '2021-03-23' , 1296, 'fresh produce');
+INSERT INTO product VALUES( 58749 , 'almond milk 1L' , 2563 , 251.25 , '2021-05-09' , 1562, 'fresh produce');
+INSERT INTO product  VALUES( 98560 , 'Amul butter 500g' , 5478 , 225.00 , '2021-06-19' , 4521, 'fresh produce');
+INSERT INTO product  VALUES( 25463 , 'Amul cheese 200g' , 1452 , 113.00 , '2021-03-12' , 1052, 'fresh produce');
+INSERT INTO product  VALUES( 35621 , 'Epigamia Greek yogurt 90g ' , 6523 , 45.00 ,  '2021-05-06' , 5623, 'fresh produce');
+INSERT INTO product  VALUES( 78965 , 'English Whole Wheat Bread' , 9563 , 40.00 , '2021-03-25' , 8895, 'fresh produce');
+ 
+INSERT INTO product  VALUES(  14587 , 'Smoke alarm' , 250 , 650.00 , '2021-04-15' , 112 , 'household items');
+INSERT INTO product  VALUES( 27895 , 'Vaccum cleaner' , 100 , 1500 , '2021-05-15' , 	48 , 'household items');
+INSERT INTO product  VALUES( 30214 , 'Lamp' , 390 , 500.00 , '2021-04-16' , 280 , 'household items');
+INSERT INTO product  VALUES( 24215 ,	'Wall decor' , 450 , 350.25 , '2021-03-09' , 392, 'household items');
+INSERT INTO product  VALUES(52548 , 'Broom' , 500 , 250.99 , '2021-05-12' , 410 , 'household items');
+INSERT INTO product  VALUES(61456 , 'Dustpan' , 500 , 160.00 , '2021-05-25' , 275 , 'household items');
+INSERT INTO product  VALUES( 73244 , 'Laundary detergent' , 400 , 100.99 , '2021-05-27' , 370, 'household items');
+INSERT INTO product  VALUES(87485 , 'Mop bucket' , 150 , 900.00 , '2021-03-19'  , 90 , 'household items');
+INSERT INTO product  VALUES( 94785 , 'Cooking pans' , 560 , 1200.00 , '2021-06-01' , 450, 'household items');
+INSERT INTO product  VALUES(10589 , 'Dishsoap and sponge' , 1000 , 600.99 , '2021-06-03' , 	785 , 'household items');
+INSERT INTO product  VALUES(11255 , 'Airfreshners' , 800 , 399.25 , '2021-05-19' , 650 , 'household items');
+INSERT INTO product  VALUES(12987 , 'Cutlery sets' , 1500 , 400.25 , '2021-06-28' , 1260 , 'household items');
+INSERT INTO product  VALUES(13586 , 'Toothbrush holder' , 550 , 150.99 , '2021-08-19' , 394 , 'household items');
+INSERT INTO product  VALUES(14589 , 'Clothes hangers' , 1600 , 90.25 , 	'2021-06-13' , 	1125 , 'household items');
+INSERT INTO product  VALUES( 15589 , 'Curtains' , 900 , 750.99 , '2021-05-29' , 750 , 'household items');
+
+ 
+INSERT INTO  product VALUES( 10024 , 'Doll house' , 1000 , 150.00 , '2021-03-03' , 867 , 'kids section');
+INSERT INTO  product VALUES( 24785 , 'Soft toys' ,	4000 , 60.00 , '2021-03-05' , 3587, 'kids section');
+INSERT INTO  product VALUES( 30231 , 'Feeding bottle' , 500 , 25.00 , '2021-04-16' , 250, 'kids section'); 
+INSERT INTO  product VALUES( 47896 , 'Bibs' , 2000 , 50.00 , '2021-03-12' , 1786, 'kids section');
+INSERT INTO  product VALUES( 50002 , 'Baby dresses' , 3000 , 300.00 , '2021-0-20' , 1875, 'kids section');
+INSERT INTO  product VALUES( 64562 , 'Crib' , 100 , 2500.25 , '2021-03-22' , 62, 'kids section');
+INSERT INTO product VALUES( 70256 , 'Disposable diapers' , 400 , 200.00 , '2021-04-02' , 297, 'kids section');
+INSERT INTO  product VALUES( 89653 , 'Swaddle cloth' , 300 , 199.99 , '2021-04-13' , 228, 'kids section');
+INSERT INTO product  VALUES( 94586 , 'Bathtub' , 250 , 600.99 , '2021-06-13' , 87, 'kids section');
+INSERT INTO product  VALUES( 10456 , 'Baby wash and shampoo' , 1500 , 500.25 , '2021-04-15' , 1068, 'kids section');
+INSERT INTO product  VALUES( 11258 , 'Baby cream' , 800 , 250.25 , '2021-04-22' , 695, 'kids section');
+INSERT INTO product  VALUES( 12025 , 'Woollen caps and booties' , 1000 , 160.99 , '2021-04-29' , 986, 'kids section');
+INSERT INTO product  VALUES( 13953 , 'Kiddie pools' , 200 , 800.25 , '2021-05-03' , 195, 'kids section');
+INSERT INTO product  VALUES( 14156 , 'Playhouses' , 250 , 1700 , '2021-05-08' , 175, 'kids section');
+INSERT INTO product  VALUES( 15426 , 'Shoes and socks' , 1600 , 400.00 , '2021-06-22' , 1370, 'kids section');
+ 
+ 
+ 
+INSERT INTO product  VALUES( 14564 , 'Lakmé Absolute Shine Line' , 4500 , 450.99 , '2021-02-06' , 3500 , 'cosmetics');
+INSERT INTO product  VALUES( 25465 , 'Lakmé Eyeconic Blue Mascara' , 8900 , 350.00 , '2021-02-07' , 7800, 'cosmetics');
+INSERT INTO product VALUES( 41599 , 'Lakmé Sun Expert Ultra Matte SPF 40' , 5600 , 20025 , '2021-02-09' , 4600, 'cosmetics');
+INSERT INTO product VALUES( 30321 , 'MAYBELLINE NEW YORK Colossal Kajal' , 3500 , 175.89 , '2021-02-08' , 2300, 'cosmetics');
+INSERT INTO product VALUES( 54856 , 'BB Cream' , 	8760 , 250.25 , '2021-02-11' , 4000, 'cosmetics');
+INSERT INTO product VALUES( 65478 , 'NIVEA Cherry Fruity  Lip Balm' , 2300 , 789.99 , '2021-02-10' , 100, 'cosmetics');
+INSERT INTO product VALUES( 74554 , 'plum overnight recovery duo' , 4500 , 299.00 , '2021-02-13' , 2300, 'cosmetics');
+INSERT INTO product VALUES( 66566 , 'lakme 9 to 5 complexion care cream' , 6789 , 256.00 , '2021-02-12' , 4500, 'cosmetics');
+INSERT INTO product VALUES( 85656 , 'nykaa ultra matte lipstick' , 8907 , 1009.99 , '2021-02-14'  , 5000, 'cosmetics');
+INSERT INTO product VALUES( 15545 , 'Rimmel London Stay Matte Pressed Powder - Honey 8.5 g' , 6788 , 1420.25 , '2021-04-18' , 5233, 'cosmetics');
+INSERT INTO product VALUES( 14002 , 'Lakme Absolute Skin Natural Mousse' , 560 , 245.99 , '2021-03-21' , 120, 'cosmetics');
+INSERT INTO product VALUES( 93486 , 'concealer 404' , 2345 , 244.00 , '2021-02-15' , 1000, 'cosmetics');
+INSERT INTO product  VALUES( 10475 , 'Faces Canada  Intense Gel Kajal  - Black' , 1567 , 890.00 , '2021-04-17' , 1000, 'cosmetics');
+INSERT INTO product VALUES( 11456 , 'L.A. Girl HD PRO  Powder - Fair' , 6789 , 700.25 , '2021-02-17' , 5682, 'cosmetics');
+INSERT INTO product VALUES( 12001 , 'lakme primer' , 987 , 230.99 , '2021-02-18' , 896, 'cosmetics');
+INSERT INTO product VALUES( 13589 , 'nykaa compact' , 2345 , 500.99 , '2021-02-19' , 1020, 'cosmetics');
+ 
+
+ INSERT INTO product VALUES( 14854 , 'red chilli powder 1kg' , 1500 , 30.00 , '2021-01-05' , 1487 , 'packaged produce');
+INSERT INTO  product VALUES(25487 , 'turmeric powder 1kg' , 1500 , 30.99 , '2021-01-05' , 1376, 'packaged produce');
+INSERT INTO product VALUES( 35548 , 'fennel seeds 500g' , 800 , 35.25 , '2021-02-08' , 756 , 'packaged produce');
+INSERT INTO product  VALUES(52145 , 'coarse salt 1kg' , 1500 , 20.25 , '2021-03-23' , 1396, 'packaged produce');
+INSERT INTO product VALUES(43343 , 'granulated sugar 1kg' , 1000 , 55.47 , '2021-03-16' , 986 , 'packaged produce');
+INSERT INTO product  VALUES( 65485 , 'shin ramyun' , 1000 , 489.00 , '2021-03-14' , 	896, 'packaged produce'); 
+INSERT INTO product VALUES( 74587 , 'Maggi' , 2500 , 100.25 , '2021-03-16' , 2296, 'packaged produce');
+INSERT INTO product VALUES(85647 , 'Garam masala' , 500 , 69.19 , '2021-04-21' , 396 , 'packaged produce');
+INSERT INTO product VALUES(91565 , 'Samyang  ramen noodles' , 1500 , 250.25 , '2021-04-09' , 1200, 'packaged produce');
+INSERT INTO product VALUES(45565 , 'pancake mix' , 2000 , 164.25 , '2021-05-30' , 	1500 , 'packaged produce');
+INSERT INTO product VALUES(54854 , 'kelloggs muesli' , 3500 , 375.25 , '2021-05-27' , 	2000 , 'packaged produce');
+INSERT INTO product VALUES(58556 , 'haldiram makhani rice' , 	6000 ,	840 ,'2021-03-01' , 	4000 , 'packaged produce');
+INSERT INTO product VALUES(35644 , 'vegetable upma' , 	8000 , 	75 , 	'2021-02-13' , 	6540 , 'packaged produce');
+INSERT INTO product VALUES(95959 , 'yogabar fruits nuts' , 8960 , 	156 , 	'2021-01-23' ,	7500 , 'packaged produce');
+INSERT INTO product VALUES(66985 , 'MTR pongal' ,     4500 ,	99.99 , 	'2021-04-06' ,	3450 , 'packaged produce');

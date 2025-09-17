@@ -1,0 +1,7 @@
+{
+    "java.debug.settings.onBuildFailureProceed": true,
+    "files.associations": {
+        "6_2.C": "cpp",
+        "9_3.C": "cpp"
+    }
+}

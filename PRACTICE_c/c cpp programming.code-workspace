@@ -1,0 +1,18 @@
+{
+	"folders": [
+		{
+			"path": "c c++"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"CONDITIONAL.C": "cpp",
+			"GREEE.C": "cpp",
+			"ODD EVEN.C": "cpp",
+			"ODD EVEN .C": "cpp",
+			"s4.C": "cpp",
+			"LAB4 .C": "cpp",
+			"A1.C": "cpp"
+		}
+	}
+}
